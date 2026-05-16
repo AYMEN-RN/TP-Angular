@@ -97,9 +97,8 @@ ng serve
 ## 📸 Screenshots
 
 > **Note:** Screenshots of the working application will be placed here.
-> 
-> *[Placeholder for Home Page screenshot]*
-> *[Placeholder for Product Item screenshot]*
+![Home](assets/home.png)
+![Dashboard](assets/dashboard.png)
 
 ---
 
