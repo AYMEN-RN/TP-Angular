@@ -96,9 +96,8 @@ ng serve
 
 ## 📸 Screenshots
 
-> **Note:** Screenshots of the working application will be placed here.
-![Home](assets/home.png)
-![Dashboard](assets/dashboard.png)
+![Home](screenshots/home.png)
+![Dashboard](screenshots/item.png)
 
 ---
 
